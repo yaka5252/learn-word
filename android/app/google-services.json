@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "824811618590",
+    "project_id": "hali-hanem",
+    "storage_bucket": "hali-hanem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824811618590:android:2f754182d6fff59371890f",
+        "android_client_info": {
+          "package_name": "com.example.learn_word"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "824811618590-15pdmus2n7sm8hqp1q403q50ecr071q4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.learn_word",
+            "certificate_hash": "5278d4a054486cc7536339012fb2280251b8486b"
+          }
+        },
+        {
+          "client_id": "824811618590-th718d0gj674bsevm1m4ul9rradtgn3e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsptY8JKlyAdqSNW7RYKrMV44ivOJF__4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "824811618590-th718d0gj674bsevm1m4ul9rradtgn3e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "824811618590-cupk1sg4u9kuhntv2ubv48ijshv95phd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.learnWord"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
